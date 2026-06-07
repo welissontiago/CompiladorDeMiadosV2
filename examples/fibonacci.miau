@@ -1,0 +1,25 @@
+~ ============================================================
+~ fibonacci.miau  -  Imprime os N primeiros termos de Fibonacci
+~ Demonstra: multiplas variaveis, laco while, atribuicao encadeada
+~ ============================================================
+
+miau n;
+miau a;
+miau b;
+miau prox;
+miau i;
+
+meow "Quantos termos da sequencia de Fibonacci?";
+mrow n;
+
+a = 0;
+b = 1;
+i = 0;
+
+nya (i < n) {
+    meow a;
+    prox = a + b;
+    a = b;
+    b = prox;
+    i = i + 1;
+}

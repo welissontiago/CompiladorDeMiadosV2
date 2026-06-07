@@ -1,0 +1,27 @@
+~ ============================================================
+~ erro_tipo.miau  -  Programa INVALIDO usado para demonstrar
+~                    a deteccao de erros pela analise semantica.
+~
+~ Espera-se que o compilador rejeite com mensagens claras.
+~ Execute:  java -cp bin miaulang.Main examples/erro_tipo.miau
+~ ============================================================
+
+miau x;
+miaumiau flag;
+
+x = 10;
+flag = prrr;
+
+~ ERRO: somar inteiro com booleano
+x = x + flag;
+
+~ ERRO: condicao do purr deve ser booleana
+purr (x + 1) {
+    meow "isto nunca compila";
+}
+
+~ ERRO: usar variavel nao declarada
+y = 5;
+
+~ ERRO: redeclaracao no mesmo escopo
+miau x;

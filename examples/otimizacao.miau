@@ -1,0 +1,26 @@
+~ ============================================================
+~ otimizacao.miau  -  Demonstra constant folding do otimizador
+~ Compare a saida com --ir versus --ir-opt para ver o efeito:
+~     java -cp bin miaulang.Main examples/otimizacao.miau --ir --ir-opt
+~ ============================================================
+
+miau x;
+miau y;
+miau z;
+
+~ todas as expressoes abaixo sao computadas em tempo de compilacao
+x = 3 + 5 * 2;          ~ vira ASSIGN x, 13
+y = (10 - 4) * (2 + 1); ~ vira ASSIGN y, 18
+z = x + y;              ~ permanece em tempo de execucao
+
+meow "Resultados:";
+meow x;
+meow y;
+meow z;
+
+~ if com condicao constante e eliminado por dead code elimination
+purr (1 == 1) {
+    meow "ramo verdadeiro sempre executa";
+} hiss {
+    meow "ramo falso jamais executa (sera eliminado pelo DCE)";
+}

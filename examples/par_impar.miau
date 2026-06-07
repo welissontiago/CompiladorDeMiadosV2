@@ -1,0 +1,22 @@
+~ ============================================================
+~ par_impar.miau  -  Verifica se um numero e par ou impar
+~ Demonstra: if-else (purr/hiss), operador divisao
+~ ============================================================
+
+miau n;
+miau metade;
+miau reconstruido;
+
+meow "Digite um numero inteiro:";
+mrow n;
+
+~ MiauLang nao tem operador modulo, usamos:
+~   n e par  <=>  (n / 2) * 2 == n
+metade = n / 2;
+reconstruido = metade * 2;
+
+purr (reconstruido == n) {
+    meow "O numero e PAR (miau!)";
+} hiss {
+    meow "O numero e IMPAR (mrow!)";
+}

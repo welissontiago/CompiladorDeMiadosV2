@@ -1,0 +1,22 @@
+~ ============================================================
+~ fatorial.miau  -  Calcula o fatorial de um numero
+~ Demonstra: mrow, laco nya (while), aritmetica, relacional
+~ ============================================================
+
+miau n;
+miau fat;
+miau i;
+
+meow "Digite um numero inteiro nao negativo:";
+mrow n;
+
+fat = 1;
+i = 1;
+
+nya (i <= n) {
+    fat = fat * i;
+    i = i + 1;
+}
+
+meow "Fatorial:";
+meow fat;

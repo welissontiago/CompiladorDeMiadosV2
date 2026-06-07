@@ -1,0 +1,13 @@
+~ ============================================================
+~ hello.miau  -  Programa "Ola Mundo" da MiauLang
+~ Demonstra: declaracao, atribuicao, print de string e inteiro
+~ ============================================================
+
+miau x;
+
+meow "Miau! Bem vindo a MiauLang!";
+
+x = 42;
+
+meow "Valor de x:";
+meow x;

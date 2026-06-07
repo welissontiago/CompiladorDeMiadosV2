@@ -1,0 +1,19 @@
+~ ============================================================
+~ soma.miau  -  Le dois numeros e exibe a soma
+~ Demonstra: leitura de inteiros, soma simples, escrita
+~ ============================================================
+
+miau a;
+miau b;
+miau soma;
+
+meow "Digite o primeiro numero:";
+mrow a;
+
+meow "Digite o segundo numero:";
+mrow b;
+
+soma = a + b;
+
+meow "A soma e:";
+meow soma;
